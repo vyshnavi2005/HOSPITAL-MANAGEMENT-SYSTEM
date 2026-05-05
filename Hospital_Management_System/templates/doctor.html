@@ -1,0 +1,24 @@
+{% include 'navbar.html' %}
+<a href="/dashboard" class="btn btn-primary">🏠 Home</a>
+
+<h3>Add Doctor</h3>
+<form action="/add_doctor" method="post">
+    <input name="name" placeholder="Doctor Name" class="form-control mb-2">
+    <input name="spec" placeholder="Specialization" class="form-control mb-2">
+    <button class="btn btn-success">Add</button>
+</form>
+
+<hr>
+
+<h3>Doctor List</h3>
+<table class="table">
+<tr><th>ID</th><th>Name</th><th>Specialization</th></tr>
+
+{% for d in doctors %}
+<tr>
+<td>{{d[0]}}</td>
+<td>{{d[1]}}</td>
+<td>{{d[2]}}</td>
+</tr>
+{% endfor %}
+</table>

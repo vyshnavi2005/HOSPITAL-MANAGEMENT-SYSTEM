@@ -1,0 +1,40 @@
+{
+  "doctors": [
+    {"name": "Dr. Smith", "specialization": "Cardiology"},
+    {"name": "Dr. John", "specialization": "Neurology"}
+  ],
+
+  "patients": [
+    {"name": "Rahul", "age": 25, "disease": "Fever"},
+    {"name": "Anjali", "age": 30, "disease": "Diabetes"}
+  ],
+
+  "appointments": [
+    {"patient": "Rahul", "doctor": "Dr. Smith", "date": "2026-04-10"}
+  ],
+
+  "lab": [
+    {"patient": "Rahul", "test": "Blood Test", "result": "Normal"},
+    {"patient": "Anjali", "test": "Sugar Test", "result": "High"}
+  ],
+
+  "billing": [
+    {"patient": "Rahul", "amount": 1500, "status": "Paid"},
+    {"patient": "Anjali", "amount": 2000, "status": "Pending"}
+  ],
+
+  "insurance": [
+    {"patient": "Rahul", "provider": "LIC", "status": "Approved"},
+    {"patient": "Anjali", "provider": "Star Health", "status": "Pending"}
+  ],
+
+  "pharmacy": [
+    {"patient": "Rahul", "medicine": "Paracetamol", "quantity": 10},
+    {"patient": "Anjali", "medicine": "Insulin", "quantity": 5}
+  ],
+
+  "discharge": [
+    {"patient": "Rahul", "date": "2026-04-12", "status": "Recovered"},
+    {"patient": "Anjali", "date": "2026-04-13", "status": "Under Observation"}
+  ]
+}

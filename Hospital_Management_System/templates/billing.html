@@ -1,0 +1,22 @@
+<a href="/dashboard" class="btn btn-primary">🏠 Home</a>
+
+<h3>Add Bill</h3>
+<form action="/add_bill" method="post">
+    <input name="name" placeholder="Patient Name" class="form-control mb-2">
+    <input name="amount" placeholder="Amount" class="form-control mb-2">
+    <button class="btn btn-success">Add</button>
+</form>
+
+<hr>
+
+<table class="table">
+<tr><th>ID</th><th>Patient</th><th>Amount</th></tr>
+
+{% for b in billing %}
+<tr>
+<td>{{b[0]}}</td>
+<td>{{b[1]}}</td>
+<td>{{b[2]}}</td>
+</tr>
+{% endfor %}
+</table>

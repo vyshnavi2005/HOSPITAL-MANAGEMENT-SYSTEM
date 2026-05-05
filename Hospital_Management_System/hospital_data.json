@@ -1,0 +1,11 @@
+{
+  "doctors": [],
+  "patients": [],
+  "appointments": [],
+  "schedules": []
+}
+[
+  {"patient": "Ravi", "doctor": "Dr. Sharma", "date": "2026-04-10"},
+  {"patient": "Priya", "doctor": "Dr. Meena", "date": "2026-04-11"},
+  {"patient": "Arun", "doctor": "Dr. Kumar", "date": "2026-04-12"}
+]

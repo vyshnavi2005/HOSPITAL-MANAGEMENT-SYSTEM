@@ -1,0 +1,23 @@
+{% include 'navbar.html' %}
+<a href="/dashboard" class="btn btn-primary">🏠 Home</a>
+
+<h3>Add Test</h3>
+<form action="/add_test" method="post">
+    <input name="name" placeholder="Test Name" class="form-control mb-2">
+    <input name="result" placeholder="Result" class="form-control mb-2">
+    <button class="btn btn-success">Add</button>
+</form>
+
+<hr>
+
+<table class="table">
+<tr><th>ID</th><th>Test</th><th>Result</th></tr>
+
+{% for l in lab %}
+<tr>
+<td>{{l[0]}}</td>
+<td>{{l[1]}}</td>
+<td>{{l[2]}}</td>
+</tr>
+{% endfor %}
+</table>

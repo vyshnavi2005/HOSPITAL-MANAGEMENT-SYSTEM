@@ -1,0 +1,23 @@
+{% include 'navbar.html' %}
+<a href="/dashboard" class="btn btn-primary">🏠 Home</a>
+
+<h3>Add Medicine</h3>
+<form action="/add_medicine" method="post">
+    <input name="name" placeholder="Medicine Name" class="form-control mb-2">
+    <input name="price" placeholder="Price" class="form-control mb-2">
+    <button class="btn btn-success">Add</button>
+</form>
+
+<hr>
+
+<table class="table">
+<tr><th>ID</th><th>Medicine</th><th>Price</th></tr>
+
+{% for p in pharmacy %}
+<tr>
+<td>{{p[0]}}</td>
+<td>{{p[1]}}</td>
+<td>{{p[2]}}</td>
+</tr>
+{% endfor %}
+</table>
